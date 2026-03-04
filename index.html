@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<!--
+  ============================================
+  INDEX.HTML — Portfolio de Limamou Sow
+  Étape 2 : Dark mode, Typing, Photo, Formulaire
+  ============================================
+-->
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Limamou Sow — Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- ==========================================
+       NAVIGATION
+       ========================================== -->
+  <nav>
+    <a href="#hero" class="nav-logo">LS.</a>
+    <div class="nav-droite">
+      <ul class="nav-liens">
+        <li><a href="#hero">Accueil</a></li>
+        <li><a href="#competences">Compétences</a></li>
+        <li><a href="#projets">Projets</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <!-- Bouton Dark Mode -->
+      <button id="btn-theme" title="Changer le thème">🌙</button>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO
+       ========================================== -->
+  <section id="hero">
+    <div class="hero-contenu">
+
+      <div>
+        <p class="hero-badge apparaitre">🎓 Étudiant en Génie Informatique</p>
+
+        <h1 class="hero-titre apparaitre">
+          Bonjour, je suis<br><span>Limamou Sow</span>
+        </h1>
+
+        <!--
+          TYPING EFFECT
+          Le span#typing-text est vide au départ.
+          JavaScript y ajoute les lettres une à une.
+          Le span.curseur crée le curseur clignotant.
+        -->
+        <p class="typing-ligne apparaitre">
+          <span id="typing-text"></span><span class="curseur"></span>
+        </p>
+
+        <p class="hero-sous-titre apparaitre">
+          Passionné par le développement web et la résolution de problèmes.
+          En 1ère année à l'École de Génie Informatique, je construis mes compétences
+          pour créer des solutions numériques impactantes.
+        </p>
+
+        <div class="hero-boutons apparaitre">
+          <a href="#projets" class="btn-primaire">Voir mes projets →</a>
+          <a href="#contact" class="btn-secondaire">Me contacter</a>
+        </div>
+      </div>
+
+      <!--
+        PHOTO DE PROFIL
+        #avatar    → cliquable, ouvre l'explorateur de fichiers
+        #input-photo → input file caché, déclenché par le clic sur l'avatar
+        .avatar-hint → texte d'aide qui apparaît au survol
+      -->
+      <div class="hero-visuel">
+        <div id="avatar">
+          L
+          <span class="avatar-hint">📷 Changer la photo</span>
+        </div>
+        <input type="file" id="input-photo" accept="image/*" style="display:none" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       COMPÉTENCES
+       ========================================== -->
+  <section id="competences">
+    <h2 class="section-titre">Mes Compétences</h2>
+    <p class="section-sous-titre">Technologies que j'apprends et maîtrise progressivement</p>
+    <div class="grille-competences">
+
+      <div class="carte-competence">
+        <div class="comp-icone">🌐</div>
+        <div class="comp-nom">HTML</div>
+        <div class="barre-fond"><div class="barre-remplie" style="width:75%"></div></div>
+      </div>
+
+      <div class="carte-competence">
+        <div class="comp-icone">🎨</div>
+        <div class="comp-nom">CSS</div>
+        <div class="barre-fond"><div class="barre-remplie" style="width:65%"></div></div>
+      </div>
+
+      <div class="carte-competence">
+        <div class="comp-icone">⚡</div>
+        <div class="comp-nom">JavaScript</div>
+        <div class="barre-fond"><div class="barre-remplie" style="width:65%"></div></div>
+      </div>
+
+      <div class="carte-competence">
+        <div class="comp-icone">🐍</div>
+        <div class="comp-nom">Python</div>
+        <div class="barre-fond"><div class="barre-remplie" style="width:40%"></div></div>
+      </div>
+
+      <div class="carte-competence">
+        <div class="comp-icone">🔧</div>
+        <div class="comp-nom">Git & GitHub</div>
+        <div class="barre-fond"><div class="barre-remplie" style="width:35%"></div></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       PROJETS
+       ========================================== -->
+  <section id="projets">
+    <div class="interieur">
+      <h2 class="section-titre">Mes Projets</h2>
+      <p class="section-sous-titre">Ce que j'ai créé jusqu'à présent</p>
+      <div class="grille-projets">
+
+        <div class="carte-projet">
+          <div class="projet-bandeau" style="background:linear-gradient(135deg,#dbeafe,#bfdbfe)">🌐</div>
+          <div class="projet-corps">
+            <div class="projet-titre">Portfolio Personnel</div>
+            <p class="projet-desc">Mon site portfolio développé en HTML, CSS et JavaScript.</p>
+            <div class="projet-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="carte-projet">
+          <div class="projet-bandeau" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0)">🧮</div>
+          <div class="projet-corps">
+            <div class="projet-titre">Calculatrice Web</div>
+            <p class="projet-desc">Application de calcul interactive avec interface intuitive.</p>
+            <div class="projet-tags">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="carte-projet">
+          <div class="projet-bandeau" style="background:linear-gradient(135deg,#fef3c7,#fde68a)">🚀</div>
+          <div class="projet-corps">
+            <div class="projet-titre">Projet à venir…</div>
+            <p class="projet-desc">Mon prochain projet est en cours de développement.</p>
+            <div class="projet-tags"><span class="tag">En cours</span></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FORMULAIRE DE CONTACT
+       ==========================================
+       POURQUOI id="contact-section" et pas "contact" ?
+       Le lien <a href="#contact"> de la nav pointe vers
+       le footer#contact. La section formulaire a son
+       propre id pour ne pas confondre les deux.
+  -->
+  <section id="contact-section">
+    <h2 class="section-titre">Envoie-moi un message</h2>
+    <p class="section-sous-titre">Je réponds généralement sous 24h</p>
+
+    <form id="formulaire-contact" novalidate>
+
+      <div class="champ-groupe">
+        <label for="champ-nom">Nom complet</label>
+        <input type="text" id="champ-nom" placeholder="Ex: Fatou Diallo" />
+      </div>
+
+      <div class="champ-groupe">
+        <label for="champ-email">Adresse email</label>
+        <input type="email" id="champ-email" placeholder="ex: fatou@email.com" />
+      </div>
+
+      <div class="champ-groupe">
+        <label for="champ-message">Message</label>
+        <textarea id="champ-message" rows="5" placeholder="Écris ton message ici…"></textarea>
+      </div>
+
+      <!-- Message de retour (succès ou erreur) -->
+      <div id="retour-formulaire" class="retour-formulaire"></div>
+
+      <button type="submit" id="btn-envoyer">Envoyer le message</button>
+
+    </form>
+  </section>
+
+  <!-- ==========================================
+       FOOTER
+       ========================================== -->
+  <footer id="contact">
+    <div class="footer-liens">
+      <a href="mailto:limamou@email.com" class="lien-social">📧 Email</a>
+      <a href="https://github.com/" target="_blank" class="lien-social">🐙 GitHub</a>
+      <a href="https://linkedin.com/" target="_blank" class="lien-social">💼 LinkedIn</a>
+    </div>
+    <div class="footer-bas">© 2025 Limamou Sow · Étudiant en Génie Informatique</div>
+  </footer>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
